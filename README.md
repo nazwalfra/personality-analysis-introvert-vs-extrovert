@@ -48,7 +48,7 @@ The project applies the following methods:
 - Poster design
 - Project presentation
 
-**Tommy**
+**Tomy**
 - Python coding
 - Statistical analysis
 - Report review
